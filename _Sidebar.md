@@ -1,4 +1,4 @@
-## [Página principal](https://github.com/USanz/Mecatronica-Proyecto/wiki)
+## [Página principal](https://github.com/USanz/Mecatronica-Proyecto/wiki/Proyecto-de-mecatr%C3%B3nica:-RoBall)
 
 ### Fases:
 
