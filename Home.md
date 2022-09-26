@@ -1,6 +1,6 @@
 # Proyecto de mecatrónica: RoBall
 
-[gif: futuro logo]
+![RoBall logo](./RoBall_logo.gif)
 
 ## Resumen de la estructura de trabajo:
 
@@ -8,7 +8,7 @@ Seguiremos varias fases para la creación del proyecto, las cuales serán desarr
 
  - Fase de ideas.
  - Fase de pruebas y adquisición de materiales.
- - Fase de maquetado.
+ - Fase de maquetado y diseño.
  - Fase de retoques.
  - Fase final.
 
