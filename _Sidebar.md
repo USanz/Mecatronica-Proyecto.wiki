@@ -2,7 +2,7 @@
 
 ### Fases:
 
- - [Fase de ideas]()
+ - [Fase de ideas](https://github.com/USanz/Mecatronica-Proyecto/wiki/Fase-de-ideas)
  - [Fase de pruebas y adquisición de materiales]()
  - [Fase de maquetado y diseño]()
  - [Fase de retoques]()
