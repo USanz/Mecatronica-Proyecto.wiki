@@ -1,6 +1,6 @@
 # Proyecto de mecatrónica: RoBall
 
-![RoBall logo](./RoBall_logo.gif)
+![RoBall logo](https://github.com/USanz/Mecatronica-Proyecto/blob/main/doc/RoBall_logo.gif)
 
 ## Resumen de la estructura de trabajo:
 
