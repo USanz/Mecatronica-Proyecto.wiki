@@ -1,5 +1,3 @@
-# Fase de ideas
-
 En principio pusimos 3 ideas distintas sobre la mesa para realizar el proyecto de esta asignatura:
 
  - Robot equilibrista.
