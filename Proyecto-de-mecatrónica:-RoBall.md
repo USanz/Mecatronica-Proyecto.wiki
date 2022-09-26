@@ -1,4 +1,4 @@
-# Proyecto de mecatrónica: RoBall
+
 
 ![RoBall logo](https://github.com/USanz/Mecatronica-Proyecto/blob/main/doc/RoBall_logo.gif)
 
@@ -6,7 +6,7 @@
 
 Seguiremos varias fases para la creación del proyecto, las cuales serán desarrolladas cada una en una página distinta de la wiki:
 
- - Fase de ideas.
+ - [Fase de ideas](https://github.com/USanz/Mecatronica-Proyecto/wiki/Fase-de-ideas)
  - Fase de pruebas y adquisición de materiales.
  - Fase de maquetado y diseño.
  - Fase de retoques.
