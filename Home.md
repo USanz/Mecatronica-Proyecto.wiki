@@ -1,4 +1,4 @@
-
+Proyecto de mecatrónica: RoBall
 
 ![RoBall logo](https://github.com/USanz/Mecatronica-Proyecto/blob/main/doc/RoBall_logo.gif)
 
@@ -16,6 +16,6 @@ Seguiremos varias fases para la creación del proyecto, las cuales serán desarr
 
 ### Autores:
 
- - Unai Sanz
- - Javier De La Canóniga
- - Jorge Rando
+ - [Unai Sanz](https://github.com/USanz)
+ - [Javier De La Canóniga](https://github.com/javi-dbgr)
+ - [Jorge Rando](https://github.com/jorgerando)
