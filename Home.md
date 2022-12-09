@@ -15,13 +15,13 @@ Seguiremos varias fases para la creación del proyecto, las cuales serán desarr
 # Fase actual: Fase de pruebas y adquisición de materiales.
 
 
-# Materiales :hammer_and_wrench: 
+# Materials :hammer_and_wrench: 
 
-# Mecánica :gear:  
+# Mechanics :gear:  
 
-# Electrónica :zap: 
+# Electric :zap: 
 
-# Control | Código :man_technologist: 
+# Control / Programming :man_technologist: 
 
 
 ### Autores:
