@@ -30,7 +30,7 @@ Seguiremos varias fases para la creación del proyecto, las cuales serán desarr
 | Servo  | Servo High Torque 20KG  | |  20€|
 | Ball  | 25cm Huron Ball | | 15€|
 | Arduino  | Arduino uno | | 3€|
-| Shield  |  | | |
+| Shield  | Motor Control L293D  | |  3€|
 | Bluetooth module | arduino Bluetooth module HC-05 | | 10€|
 | Wood | 2.1cm birch phenolic plywood board | | --|
  
