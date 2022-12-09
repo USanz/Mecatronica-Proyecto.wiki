@@ -86,6 +86,8 @@ Then, we convert from polar coordinates to cartesian coordinates to get the x an
 
 Having done that we map the x coordinate to the servo range, [50, 80], and the y coordinate to the motors range, [-255, 255].
 
+Testing the movement of the robot we concluded that adding more weight to the pendulum worked better when turning and stabilizing itself, in this case we added exactly 72 iron pieces of 5g, which adds up to 360g.
+
 # Authors:
 
  - [Unai Sanz](https://github.com/USanz)
