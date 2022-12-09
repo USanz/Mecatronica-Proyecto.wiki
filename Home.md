@@ -52,7 +52,7 @@ Here it is the assembly guide:
 <img src="https://user-images.githubusercontent.com/69701088/206741958-7ad5d247-9b4e-49bf-9e83-15ed5214b37d.png" width="250" height="350" />
 
 
-
+## 3D Print Parts <img src="https://media.giphy.com/media/l2JhwdnrGvfnoXrzi/giphy.gif" width="45" height="45"/>
 
 ### Ball Fasteners 
 
@@ -61,7 +61,6 @@ Here it is the assembly guide:
 ### Counterweight
 
 ### Servo clamp
-
 
 # Electric :zap: 
 
