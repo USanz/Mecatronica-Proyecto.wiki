@@ -14,8 +14,6 @@
 RoBall it is an open source robot project made for the fourth-year subject of robotics software engineering "mechatronics" .
 The goal was to create an all-terrain spherical displacement robot at an affordable cost.
 
-[video]
-
 <!---
 ## ---
 Seguiremos varias fases para la creación del proyecto, las cuales serán desarrolladas cada una en una página distinta de la wiki:
