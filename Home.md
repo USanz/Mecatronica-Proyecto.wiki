@@ -1,5 +1,9 @@
-Proyecto de mecatrónica: RoBall
 
+<div align="center">
+
+# <img src="https://media.giphy.com/media/l4pTabAGJsmKWkXyo/giphy.gif" width="50px" height="50px"> RobotBall  <img src="https://media.giphy.com/media/l4pTabAGJsmKWkXyo/giphy.gif"  width="50px" height="50px" >
+
+</div>
 ![RoBall logo](https://github.com/USanz/Mecatronica-Proyecto/blob/main/doc/RoBall_logo.gif)
 
 ## Resumen de la estructura de trabajo:
