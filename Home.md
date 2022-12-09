@@ -21,16 +21,16 @@ Seguiremos varias fases para la creación del proyecto, las cuales serán desarr
 
 ## Materials / Tests :hammer_and_wrench: 
 
-| Material | Description | link|
+| Material | Description | Link | Price |
 | --- | --- | --- |
-| Batery | List all new or modified files |
-| Battery charger | Show file differences that haven't been staged |
-| Volatile regulator  | Show file differences that haven't been staged |
-| Servo  | Show file differences that haven't been staged |
-| Ball  | Show file differences that haven't been staged |
-| Arduino  | Show file differences that haven't been staged |
-| Shield  | Show file differences that haven't been staged |
-| Bluetooth module | Show file differences that haven't been staged |
+| Batery | BAKTH 7.2V 4000mAh NiMH RC | 
+| Battery charger | Smart NIMH/NICD Battery Charger |
+| Volatile regulator  | DC a DC Buck Converter LM2596 |
+| Servo  | Servo High Torque 20KG  |
+| Ball  | 25cm Huron Ball |
+| Arduino  | Arduino uno |
+| Shield  |  |
+| Bluetooth module | arduino Bluetooth module HC-05 |
 
 ## Mechanics :gear:  
 
