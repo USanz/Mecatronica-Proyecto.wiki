@@ -88,6 +88,8 @@ Testing the movement of the robot we concluded that adding more weight to the pe
 
 # Funcionality Test 🚀 
 
+[<img src="https://i.ytimg.com/vi/Hc79sDi3f0U/maxresdefault.jpg" width="50%">](https://www.youtube.com/watch?v=Hc79sDi3f0U "Now in Android: 55")
+
 # Authors:
 
  - [Unai Sanz](https://github.com/USanz)
