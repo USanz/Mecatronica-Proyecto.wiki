@@ -42,31 +42,38 @@ Seguiremos varias fases para la creación del proyecto, las cuales serán desarr
 | Bluetooth module | Arduino Bluetooth module HC-05 | [:phone:](https://www.amazon.es/TECNOIOT-Integrated-Bluetooth-Module-Wireless/dp/B07J66PR6B/ref=sr_1_5?keywords=arduino+bluetooth+shield&qid=1670593003&sr=8-5) | 10€|
 | Wood | 2.1cm birch phenolic plywood board | [:deciduous_tree:](https://www.leroymerlin.es/productos/madera/tablas-y-tableros/tableros-de-contrachapado/tablero-contrachapado-fenolico-abedul-de-125x250x2-1-cm-anchoxaltoxgrosor-81867830.html) | --|
 | Total |  |  | 121€ |
- 
+
+These materials and prices are orientative, feel free to carry out the project in best way ;)
 
 # Mechanics :gear:  
 
-Here it is the assembly guide:
+<div align="center">
 
-<img src="https://github.com/USanz/Mecatronica-Proyecto/blob/main/doc/assembly.png" width="200" height="350" />
+<img src="https://user-images.githubusercontent.com/69701088/206790990-3f7ed352-b13c-472f-8016-a308913982b9.jpeg" width="250" height="350" />
+<img src="https://github.com/USanz/Mecatronica-Proyecto/blob/main/doc/assembly.png" width="200" height="350" /> 
 <img src="https://user-images.githubusercontent.com/69701088/206741958-7ad5d247-9b4e-49bf-9e83-15ed5214b37d.png" width="250" height="350" />
 
+</div>
 
 ## 3D Printed Parts <img src="https://media.giphy.com/media/l2JhwdnrGvfnoXrzi/giphy.gif" width="45" height="45"/>
 
-### Ball Fasteners 
+### - Ball Fasteners 
 
 <img src="https://user-images.githubusercontent.com/69701088/206740027-ca699ed6-e523-493d-93c4-8f133a6fcc51.gif" width="580" height="200" />
 
-### Counterweight
+### - Counterweight
 
-### Servo clamp
+### - Servo clamp
+
+## Wood Parts <img src="https://media.giphy.com/media/qRe6xgfn9QNLa/giphy.gif" width="45" height="45"/>
+
+<img src="https://user-images.githubusercontent.com/69701088/206790123-b5071a82-e1f8-4e05-a615-35d3c160413b.jpeg" width="250" height="350" />
+<img src="https://user-images.githubusercontent.com/69701088/206790601-1783f475-31b6-49c6-a240-02bc797405cb.jpeg" width="250" height="350" />
 
 # Electric :zap: 
 
-Here it is the wiring diagram:
-
-<img src="https://github.com/USanz/Mecatronica-Proyecto/blob/main/doc/wiring_diagram.png" width="580" height="580" />
+<img src="https://github.com/USanz/Mecatronica-Proyecto/blob/main/doc/wiring_diagram.png" width="350" height="350" />
+<img src="https://user-images.githubusercontent.com/69701088/206792067-4bb2fd27-7b3b-494e-a6f6-dbaa014e6a80.gif" width="250" height="350" />
 
 # Control / Programming :man_technologist: 
 
@@ -78,7 +85,7 @@ With a virtual squared joystick we could place our point on a corner of this squ
 
 To do this we first limit the maximum and minimum bounds of both axes just like in this image.
 
-<img src="https://github.com/USanz/Mecatronica-Proyecto/blob/main/doc/squared_joystick.png" width="580" height="580" />
+<img src="https://github.com/USanz/Mecatronica-Proyecto/blob/main/doc/squared_joystick.png" width="350" height="350" />
 
 Then, we convert from polar coordinates to cartesian coordinates to get the x and y from the angle and distance (strength) of the joystick.
 
