@@ -86,6 +86,7 @@ With a virtual squared joystick we could place our point on a corner of this squ
 To do this we first limit the maximum and minimum bounds of both axes just like in this image.
 
 <img src="https://github.com/USanz/Mecatronica-Proyecto/blob/main/doc/squared_joystick.png" width="350" height="350" />
+<img src="https://user-images.githubusercontent.com/69701088/206793829-51a5fee8-352a-4bcf-a8a6-0e145515064f.gif" width="500" height="350" />
 
 Then, we convert from polar coordinates to cartesian coordinates to get the x and y from the angle and distance (strength) of the joystick.
 
