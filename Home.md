@@ -24,8 +24,8 @@ Seguiremos varias fases para la creación del proyecto, las cuales serán desarr
 
 | Material | Description | Link | Price |
 | --- | --- | --- | --- |
-| Batery | BAKTH 7.2V 4000mAh NiMH RC | | 25€|
-| Battery charger | Smart NIMH/NICD Battery Charger | | 17€|
+| Batery | BAKTH 7.2V 4000mAh NiMH RC | [:battery: ](https://www.amazon.es/gp/product/B07R3BML88/ref=ppx_yo_dt_b_asin_title_o04_s01ie=UTF8&psc=1) | 25€|
+| Battery charger | Smart NIMH/NICD Battery Charger | [:electric_plug:](https://www.amazon.es/gp/product/B089VXJ1NJ/ref=ppx_yo_dt_b_asin_title_o04_s00?ie=UTF8&psc=1)  | 17€|
 | Volatile regulator  | DC a DC Buck Converter LM2596 | | 3€|
 | Servo  | Servo High Torque 20KG  | |  20€|
 | Ball  | 25cm Huron Ball | | 15€|
