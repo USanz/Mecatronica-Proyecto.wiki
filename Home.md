@@ -21,16 +21,19 @@ Seguiremos varias fases para la creación del proyecto, las cuales serán desarr
 
 ## Materials / Tests :hammer_and_wrench: 
 
+
 | Material | Description | Link | Price |
-| --- | --- | --- |
-| Batery | BAKTH 7.2V 4000mAh NiMH RC | 
-| Battery charger | Smart NIMH/NICD Battery Charger |
-| Volatile regulator  | DC a DC Buck Converter LM2596 |
-| Servo  | Servo High Torque 20KG  |
-| Ball  | 25cm Huron Ball |
-| Arduino  | Arduino uno |
-| Shield  |  |
-| Bluetooth module | arduino Bluetooth module HC-05 |
+| --- | --- | --- | --- |
+| Batery | BAKTH 7.2V 4000mAh NiMH RC | | 25€|
+| Battery charger | Smart NIMH/NICD Battery Charger | | 17€|
+| Volatile regulator  | DC a DC Buck Converter LM2596 | | 3€|
+| Servo  | Servo High Torque 20KG  | |  20€|
+| Ball  | 25cm Huron Ball | | 15€|
+| Arduino  | Arduino uno | | 3€|
+| Shield  |  | | |
+| Bluetooth module | arduino Bluetooth module HC-05 | | 10€|
+| Wood | 2.1cm birch phenolic plywood board | | --|
+ 
 
 ## Mechanics :gear:  
 
