@@ -45,7 +45,9 @@ Seguiremos varias fases para la creación del proyecto, las cuales serán desarr
 Here it is the assembly guide:
 
 <img src="https://github.com/USanz/Mecatronica-Proyecto/blob/main/doc/assembly.png" width="200" height="350" />
-![a](https://user-images.githubusercontent.com/69701088/206741958-7ad5d247-9b4e-49bf-9e83-15ed5214b37d.png)
+<img src="https://user-images.githubusercontent.com/69701088/206741958-7ad5d247-9b4e-49bf-9e83-15ed5214b37d.png" width="250" height="350" />
+
+
 
 
 ### Ball Fasteners 
