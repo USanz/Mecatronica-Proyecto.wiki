@@ -7,7 +7,7 @@
 
 ![RoBall logo](https://github.com/USanz/Mecatronica-Proyecto/blob/main/doc/RoBall_logo.gif)
 
-## Project summary :page_facing_up: 
+## Project summary ☑️  
 
 
 <img src="https://user-images.githubusercontent.com/69701088/206723670-de9b3584-2c27-4316-8116-7304dcddfce0.gif" width="550" height="325"/>
