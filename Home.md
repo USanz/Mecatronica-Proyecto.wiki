@@ -14,8 +14,18 @@ Seguiremos varias fases para la creación del proyecto, las cuales serán desarr
 
 # Fase actual: Fase de pruebas y adquisición de materiales.
 
+
+# Materiales :hammer_and_wrench: 
+
+# Mecánica :gear:  
+
+# Electrónica :zap: 
+
+# Control | Código :man_technologist: 
+
+
 ### Autores:
 
  - [Unai Sanz](https://github.com/USanz)
  - [Javier De La Canóniga](https://github.com/javi-dbgr)
- - [Jorge Rando](https://github.com/jorgerando)
+ - [Jorge Rando](https://github.com/jorgerando) :canary_islands: 
