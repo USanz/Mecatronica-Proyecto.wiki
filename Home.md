@@ -14,6 +14,8 @@
 RoBall it is an open source robot project made for the fourth-year subject of robotics software engineering "mechatronics" .
 The goal was to create an all-terrain spherical displacement robot at an affordable cost.
 
+[video]
+
 <!---
 ## ---
 Seguiremos varias fases para la creación del proyecto, las cuales serán desarrolladas cada una en una página distinta de la wiki:
@@ -52,7 +54,7 @@ Here it is the assembly guide:
 <img src="https://user-images.githubusercontent.com/69701088/206741958-7ad5d247-9b4e-49bf-9e83-15ed5214b37d.png" width="250" height="350" />
 
 
-## 3D Print Parts <img src="https://media.giphy.com/media/l2JhwdnrGvfnoXrzi/giphy.gif" width="45" height="45"/>
+## 3D Printed Parts <img src="https://media.giphy.com/media/l2JhwdnrGvfnoXrzi/giphy.gif" width="45" height="45"/>
 
 ### Ball Fasteners 
 
@@ -70,8 +72,22 @@ Here it is the wiring diagram:
 
 # Control / Programming :man_technologist: 
 
+We first used the normal joystick but we realized that this way we couldn't have the maximum velocity and angle at the same time, so we came up with this idea:
 
-### Autores:
+## Squared Joystick
+
+With a virtual squared joystick we could place our point on a corner of this square to maximize both velocity and angle.
+
+To do this we first limit the maximum and minimum bounds of both axes just like in this image.
+
+<img src="https://github.com/USanz/Mecatronica-Proyecto/blob/main/doc/squared_joystick.png" width="580" height="580" />
+
+Then, we convert from polar coordinates to cartesian coordinates to get the x and y from the angle and distance (strength) of the joystick.
+
+Having done that we map the x coordinate to the servo range, [50, 80], and the y coordinate to the motors range, [-255, 255].
+
+# Authors:
+
  - [Unai Sanz](https://github.com/USanz)
  - [Javier De La Canóniga](https://github.com/javi-dbgr)
  - [Jorge Rando](https://github.com/jorgerando) <img src="https://cultofthepartyparrot.com/parrots/hd/githubparrot.gif" width="20" height="20"/>
