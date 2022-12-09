@@ -21,6 +21,17 @@ Seguiremos varias fases para la creación del proyecto, las cuales serán desarr
 
 ## Materials / Tests :hammer_and_wrench: 
 
+| Material | Description | link|
+| --- | --- | --- |
+| Batery | List all new or modified files |
+| Battery charger | Show file differences that haven't been staged |
+| Volatile regulator  | Show file differences that haven't been staged |
+| Servo  | Show file differences that haven't been staged |
+| Ball  | Show file differences that haven't been staged |
+| Arduino  | Show file differences that haven't been staged |
+| Shield  | Show file differences that haven't been staged |
+| Bluetooth module | Show file differences that haven't been staged |
+
 ## Mechanics :gear:  
 
 ## Electric :zap: 
