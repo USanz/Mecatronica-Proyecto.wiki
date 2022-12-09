@@ -1,14 +1,11 @@
 
 <div align="center">
 
-# <img src="https://media.giphy.com/media/l4pTabAGJsmKWkXyo/giphy.gif" width="50px" height="50px"> RobotBall  <img src="https://media.giphy.com/media/l4pTabAGJsmKWkXyo/giphy.gif"  width="50px" height="50px" >
+![RoBall logo](https://github.com/USanz/Mecatronica-Proyecto/blob/main/doc/RoBall_logo.gif)
 
 </div>
 
-![RoBall logo](https://github.com/USanz/Mecatronica-Proyecto/blob/main/doc/RoBall_logo.gif)
-
 ## Project summary ☑️  
-
 
 <img src="https://user-images.githubusercontent.com/69701088/206723670-de9b3584-2c27-4316-8116-7304dcddfce0.gif" width="550" height="325"/>
 <img src="https://user-images.githubusercontent.com/69701088/206730027-30f36f1f-48d3-4e30-a970-4cde0afa2c11.gif" width="325" height="325"/>
