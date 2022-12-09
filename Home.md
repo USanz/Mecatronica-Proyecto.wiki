@@ -4,10 +4,13 @@
 # <img src="https://media.giphy.com/media/l4pTabAGJsmKWkXyo/giphy.gif" width="50px" height="50px"> RobotBall  <img src="https://media.giphy.com/media/l4pTabAGJsmKWkXyo/giphy.gif"  width="50px" height="50px" >
 
 </div>
+
 ![RoBall logo](https://github.com/USanz/Mecatronica-Proyecto/blob/main/doc/RoBall_logo.gif)
 
-## Resumen de la estructura de trabajo:
-
+## Project summary :page_facing_up: 
+RobotBall it is an open source robot project made for the fourth-year subject of robotics software engineering "mechatronics" .
+The goal was to create an all-terrain spherical displacement robot at an affordable cost.
+## ---
 Seguiremos varias fases para la creación del proyecto, las cuales serán desarrolladas cada una en una página distinta de la wiki:
 
  - [Fase de ideas](https://github.com/USanz/Mecatronica-Proyecto/wiki/Fase-de-ideas)
@@ -16,20 +19,16 @@ Seguiremos varias fases para la creación del proyecto, las cuales serán desarr
  - Fase de retoques.
  - Fase final.
 
-# Fase actual: Fase de pruebas y adquisición de materiales.
+## Materials / Tests :hammer_and_wrench: 
 
+## Mechanics :gear:  
 
-# Materials :hammer_and_wrench: 
+## Electric :zap: 
 
-# Mechanics :gear:  
-
-# Electric :zap: 
-
-# Control / Programming :man_technologist: 
+## Control / Programming :man_technologist: 
 
 
 ### Autores:
-
  - [Unai Sanz](https://github.com/USanz)
  - [Javier De La Canóniga](https://github.com/javi-dbgr)
- - [Jorge Rando](https://github.com/jorgerando) :canary_islands: 
+ - [Jorge Rando](https://github.com/jorgerando) <img src="https://cultofthepartyparrot.com/parrots/hd/githubparrot.gif" width="20" height="20"/>
