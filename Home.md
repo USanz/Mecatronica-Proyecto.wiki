@@ -44,11 +44,17 @@ Seguiremos varias fases para la creación del proyecto, las cuales serán desarr
 
 Here it is the assembly guide:
 
-<img src="https://github.com/USanz/Mecatronica-Proyecto/blob/main/doc/assembly.png" width="400" height="700" />
+<img src="https://github.com/USanz/Mecatronica-Proyecto/blob/main/doc/assembly.png" width="200" height="350" />
+![a](https://user-images.githubusercontent.com/69701088/206741958-7ad5d247-9b4e-49bf-9e83-15ed5214b37d.png)
+
+
+### Ball Fasteners 
 
 <img src="https://user-images.githubusercontent.com/69701088/206740027-ca699ed6-e523-493d-93c4-8f133a6fcc51.gif" width="580" height="200" />
 
+### Counterweight
 
+### Servo clamp
 
 
 # Electric :zap: 
