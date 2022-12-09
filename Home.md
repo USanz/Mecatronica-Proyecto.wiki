@@ -5,7 +5,7 @@
 
 </div>
 
-## Project summary ☑️  
+# Project summary ☑️  
 
 <img src="https://user-images.githubusercontent.com/69701088/206723670-de9b3584-2c27-4316-8116-7304dcddfce0.gif" width="550" height="325"/>
 <img src="https://user-images.githubusercontent.com/69701088/206730027-30f36f1f-48d3-4e30-a970-4cde0afa2c11.gif" width="325" height="325"/>
@@ -22,7 +22,7 @@ Seguiremos varias fases para la creación del proyecto, las cuales serán desarr
  - Fase de retoques.
  - Fase final.
 
-## Materials / Tests :hammer_and_wrench: 
+# Materials / Tests :hammer_and_wrench: 
 
 
 | Material | Description | Link | Price |
@@ -40,16 +40,20 @@ Seguiremos varias fases para la creación del proyecto, las cuales serán desarr
 | Total |  |  | 116 |
  
 
-## Mechanics :gear:  
+# Mechanics :gear:  
 
 Here it is the assembly guide:
 
 <img src="https://github.com/USanz/Mecatronica-Proyecto/blob/main/doc/assembly.png" width="400" height="700" />
 
+<img src="https://user-images.githubusercontent.com/69701088/206740027-ca699ed6-e523-493d-93c4-8f133a6fcc51.gif" width="580" height="200" />
 
-## Electric :zap: 
 
-## Control / Programming :man_technologist: 
+
+
+# Electric :zap: 
+
+# Control / Programming :man_technologist: 
 
 
 ### Autores:
