@@ -60,6 +60,8 @@ These materials and prices are orientative, feel free to carry out the project i
 ### - Ball Fasteners 
 
 <img src="https://user-images.githubusercontent.com/69701088/206740027-ca699ed6-e523-493d-93c4-8f133a6fcc51.gif" width="580" height="200" />
+<img src="https://user-images.githubusercontent.com/69701088/206794889-d5b22dd2-60d5-45d6-b647-a158a496c37b.gif" width="352" height="430" />
+
 
 ### - Counterweight
 
