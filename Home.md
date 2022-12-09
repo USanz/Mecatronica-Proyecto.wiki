@@ -10,9 +10,11 @@
 <img src="https://user-images.githubusercontent.com/69701088/206723670-de9b3584-2c27-4316-8116-7304dcddfce0.gif" width="550" height="325"/>
 <img src="https://user-images.githubusercontent.com/69701088/206730027-30f36f1f-48d3-4e30-a970-4cde0afa2c11.gif" width="325" height="325"/>
 
-RobotBall it is an open source robot project made for the fourth-year subject of robotics software engineering "mechatronics" .
+
+RoBall it is an open source robot project made for the fourth-year subject of robotics software engineering "mechatronics" .
 The goal was to create an all-terrain spherical displacement robot at an affordable cost.
 
+<!---
 ## ---
 Seguiremos varias fases para la creación del proyecto, las cuales serán desarrolladas cada una en una página distinta de la wiki:
 
@@ -21,6 +23,7 @@ Seguiremos varias fases para la creación del proyecto, las cuales serán desarr
  - Fase de maquetado y diseño.
  - Fase de retoques.
  - Fase final.
+-->
 
 # Materials / Tests :hammer_and_wrench: 
 
@@ -29,15 +32,16 @@ Seguiremos varias fases para la creación del proyecto, las cuales serán desarr
 | --- | --- | --- | --- |
 | Batery | BAKTH 7.2V 4000mAh NiMH RC | [:battery: ](https://www.amazon.es/gp/product/B07R3BML88/ref=ppx_yo_dt_b_asin_title_o04_s01ie=UTF8&psc=1) | 25€|
 | Battery charger | Smart NIMH/NICD Battery Charger | [:electric_plug:](https://www.amazon.es/gp/product/B089VXJ1NJ/ref=ppx_yo_dt_b_asin_title_o04_s00?ie=UTF8&psc=1)  | 17€|
+| 9V Battery | Rechargeable 9V 600mAh battery | [:battery:](https://es.aliexpress.com/item/1005003612921130.html?pdp_npi=2%40dis%21EUR%21%E2%82%AC%2010%2C69%214%2C28%20%E2%82%AC%21%21%21%21%21%40211b4cff16706035266335711ea7c2%2112000026493716445%21btf&_t=pvid%3Aafb78153-51a7-40c6-878d-22018607d2af&afTraceInfo=1005003612921130__pc__pcBridgePPC__xxxxxx__1670603526&spm=a2g0o.ppclist.product.mainProduct&gatewayAdapt=glo2esp)  | 5€|
 | Volatile regulator  | DC a DC Buck Converter LM2596 | [:potable_water:](https://www.amazon.es/gp/product/B08LVZL61S/ref=ppx_yo_dt_b_asin_title_o06_s00?ie=UTF8&psc=1)  | 3€|
 | Servo  | Servo High Torque 20KG  | [:gear:](https://www.amazon.es/gp/product/B07QFJ7L4C/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1)|20€|
 | Motors Kit | DC 6V 280 RPM 25GA370 Encoder Motor Set 4mm| [:car:](https://www.amazon.es/gp/product/B07NKT3DSM/ref=ppx_yo_dt_b_asin_title_o03_s00?ie=UTF8&psc=1)|20€|
 | Ball  | 25cm Ferret Ball | [:football:](https://www.amazon.es/gp/product/B003VIZ008/ref=ppx_yo_dt_b_asin_title_o07_s00?ie=UTF8&psc=1)  | 15€|
 | Arduino  | Arduino UNO | [:computer:](https://es.aliexpress.com/item/32831857729.html?spm=a2g0o.productlist.0.0.325d62deMRLboD&algo_pvid=e3ebf41f-9020-41ba-b85b-47aa71cf3e8c&algo_exp_id=e3ebf41f-9020-41ba-b85b-47aa71cf3e8c-0&pdp_ext_f=%7B%22sku_id%22%3A%2210000006252273245%22%7D&pdp_npi=2%40dis%21EUR%214.52%213.57%21%21%21%21%21%402100bddb16705930599964320e8c39%2110000006252273245%21sea&curPageLogUid=xGG6BsFkdpU1) | 3€|
 | Shield  | Motor Control L293D  | [:shield:](https://es.aliexpress.com/item/32321070949.html?pdp_npi=2%40dis%21EUR%21%E2%82%AC%201%2C67%211%2C67%20%E2%82%AC%21%21%21%21%21%40211b5e2116705929724078389eed6f%2150856396413%21btf&_t=pvid%3Ab7b1c825-d2f8-4246-a92f-5e8af731aa65&afTraceInfo=32321070949__pc__pcBridgePPC__xxxxxx__1670592972&spm=a2g0o.ppclist.product.mainProduct&gatewayAdapt=glo2esp) |  3€|
-| Bluetooth module | arduino Bluetooth module HC-05 | [:phone:](https://www.amazon.es/TECNOIOT-Integrated-Bluetooth-Module-Wireless/dp/B07J66PR6B/ref=sr_1_5?keywords=arduino+bluetooth+shield&qid=1670593003&sr=8-5) | 10€|
+| Bluetooth module | Arduino Bluetooth module HC-05 | [:phone:](https://www.amazon.es/TECNOIOT-Integrated-Bluetooth-Module-Wireless/dp/B07J66PR6B/ref=sr_1_5?keywords=arduino+bluetooth+shield&qid=1670593003&sr=8-5) | 10€|
 | Wood | 2.1cm birch phenolic plywood board | [:deciduous_tree:](https://www.leroymerlin.es/productos/madera/tablas-y-tableros/tableros-de-contrachapado/tablero-contrachapado-fenolico-abedul-de-125x250x2-1-cm-anchoxaltoxgrosor-81867830.html) | --|
-| Total |  |  | 116 |
+| Total |  |  | 121€ |
  
 
 # Mechanics :gear:  
@@ -60,6 +64,10 @@ Here it is the assembly guide:
 
 
 # Electric :zap: 
+
+Here it is the wiring diagram:
+
+<img src="https://github.com/USanz/Mecatronica-Proyecto/blob/main/doc/wiring_diagram.png" width="580" height="580" />
 
 # Control / Programming :man_technologist: 
 
