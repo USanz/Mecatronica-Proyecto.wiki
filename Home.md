@@ -42,6 +42,11 @@ Seguiremos varias fases para la creación del proyecto, las cuales serán desarr
 
 ## Mechanics :gear:  
 
+Here it is the assembly guide:
+
+<img src="https://github.com/USanz/Mecatronica-Proyecto/blob/main/doc/assembly.png" width="400" height="700" />
+
+
 ## Electric :zap: 
 
 ## Control / Programming :man_technologist: 
