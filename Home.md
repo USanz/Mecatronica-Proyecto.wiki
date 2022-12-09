@@ -8,8 +8,13 @@
 ![RoBall logo](https://github.com/USanz/Mecatronica-Proyecto/blob/main/doc/RoBall_logo.gif)
 
 ## Project summary :page_facing_up: 
+
+
+<img src="https://user-images.githubusercontent.com/69701088/206723670-de9b3584-2c27-4316-8116-7304dcddfce0.gif" width="640" height="360"/>
+
 RobotBall it is an open source robot project made for the fourth-year subject of robotics software engineering "mechatronics" .
 The goal was to create an all-terrain spherical displacement robot at an affordable cost.
+
 ## ---
 Seguiremos varias fases para la creación del proyecto, las cuales serán desarrolladas cada una en una página distinta de la wiki:
 
