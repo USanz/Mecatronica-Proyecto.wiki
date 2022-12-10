@@ -98,6 +98,7 @@ Testing the movement of the robot we concluded that adding more weight to the pe
 
 # Funcionality Test 🚀 
 
+<img src="https://user-images.githubusercontent.com/69701088/206865163-e1464a41-9163-490a-b756-b9dd49a44b07.gif" width="640" height="288" />
 
 
 # Authors:
