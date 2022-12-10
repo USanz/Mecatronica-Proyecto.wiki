@@ -45,13 +45,23 @@ Seguiremos varias fases para la creación del proyecto, las cuales serán desarr
 
 These materials and prices are orientative, feel free to carry out the project in best way ;)
 
-# Mechanics :gear:  
+# Mechanics :gear:
 
 <div align="center">
 
 <img src="https://user-images.githubusercontent.com/69701088/206790990-3f7ed352-b13c-472f-8016-a308913982b9.jpeg" width="250" height="350" />
 <img src="https://github.com/USanz/Mecatronica-Proyecto/blob/main/doc/assembly.png" width="200" height="350" /> 
 <img src="https://user-images.githubusercontent.com/69701088/206741958-7ad5d247-9b4e-49bf-9e83-15ed5214b37d.png" width="250" height="350" />
+<img src="https://github.com/USanz/Mecatronica-Proyecto/blob/main/doc/sketches/FastenersOriginalDesign.jpeg" width="350" height="350" />
+</div>
+
+<div align="center">
+
+<img src="https://github.com/USanz/Mecatronica-Proyecto/blob/main/doc/sketches/Measures.jpeg" width="350" height="350" /> 
+<img src="https://github.com/USanz/Mecatronica-Proyecto/blob/main/doc/sketches/servoArmOriginalDesign.jpg" width="350" height="350" />
+<img src="https://github.com/USanz/Mecatronica-Proyecto/blob/main/doc/sketches/squaredJoystickIdea.jpeg" width="350" height="350" />
+
+
 
 </div>
 
