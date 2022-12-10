@@ -95,7 +95,7 @@ Having done that we map the x coordinate to the servo range, [50, 80], and the y
 
 Testing the movement of the robot we concluded that adding more weight to the pendulum worked better when turning and stabilizing itself, in this case we added exactly 72 iron pieces of 5g, which adds up to 360g.
 
-# Funcionality Test 🚀 
+# Functionality Test 🚀 
 
 <img src="https://user-images.githubusercontent.com/69701088/206865163-e1464a41-9163-490a-b756-b9dd49a44b07.gif" width="640" height="288" />
 <img src="https://user-images.githubusercontent.com/69701088/206865887-115545f8-db78-4315-b240-583b8bbdd706.gif" width="640" height="352" />
