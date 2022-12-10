@@ -47,7 +47,7 @@ These materials and prices are orientative, feel free to carry out the project i
 
 # Mechanics :gear:
 
-<div align="center">
+<div align="left">
 
 <img src="https://user-images.githubusercontent.com/69701088/206790990-3f7ed352-b13c-472f-8016-a308913982b9.jpeg" width="250" height="350" />
 <img src="https://github.com/USanz/Mecatronica-Proyecto/blob/main/doc/assembly.png" width="200" height="350" /> 
@@ -55,14 +55,10 @@ These materials and prices are orientative, feel free to carry out the project i
 <img src="https://github.com/USanz/Mecatronica-Proyecto/blob/main/doc/sketches/FastenersOriginalDesign.jpeg" width="350" height="350" />
 </div>
 
-<div align="center">
-
-<img src="https://github.com/USanz/Mecatronica-Proyecto/blob/main/doc/sketches/Measures.jpeg" width="350" height="350" /> 
+<div align="left">
+<img src="https://github.com/USanz/Mecatronica-Proyecto/blob/main/doc/sketches/Measures.jpeg" width="350" height="350" />
 <img src="https://github.com/USanz/Mecatronica-Proyecto/blob/main/doc/sketches/servoArmOriginalDesign.jpg" width="350" height="350" />
 <img src="https://github.com/USanz/Mecatronica-Proyecto/blob/main/doc/sketches/squaredJoystickIdea.jpeg" width="350" height="350" />
-
-
-
 </div>
 
 ## 3D Printed Parts <img src="https://media.giphy.com/media/l2JhwdnrGvfnoXrzi/giphy.gif" width="45" height="45"/>
