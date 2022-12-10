@@ -45,22 +45,14 @@ Seguiremos varias fases para la creación del proyecto, las cuales serán desarr
 
 These materials and prices are orientative, feel free to carry out the project in best way ;)
 
-# Mechanics :gear:
+# Mechanics :gear:  
 
-<div align="left">
+<div align="center">
+
 <img src="https://user-images.githubusercontent.com/69701088/206790990-3f7ed352-b13c-472f-8016-a308913982b9.jpeg" width="250" height="350" />
 <img src="https://github.com/USanz/Mecatronica-Proyecto/blob/main/doc/assembly.png" width="200" height="350" /> 
 <img src="https://user-images.githubusercontent.com/69701088/206741958-7ad5d247-9b4e-49bf-9e83-15ed5214b37d.png" width="250" height="350" />
-</div>
 
-<div align="left">
-<img src="https://github.com/USanz/Mecatronica-Proyecto/blob/main/doc/sketches/FastenersOriginalDesign.jpeg" width="300" height="350" />
-<img src="https://github.com/USanz/Mecatronica-Proyecto/blob/main/doc/sketches/Measures.jpeg" width="300" height="350" />
-</div>
-
-<div align="left">
-<img src="https://github.com/USanz/Mecatronica-Proyecto/blob/main/doc/sketches/servoArmOriginalDesign.jpg" width="300" height="350" />
-<img src="https://github.com/USanz/Mecatronica-Proyecto/blob/main/doc/sketches/squaredJoystickIdea.jpeg" width="300" height="350" />
 </div>
 
 ## 3D Printed Parts <img src="https://media.giphy.com/media/l2JhwdnrGvfnoXrzi/giphy.gif" width="45" height="45"/>
@@ -71,8 +63,10 @@ These materials and prices are orientative, feel free to carry out the project i
 <img src="https://user-images.githubusercontent.com/69701088/206794889-d5b22dd2-60d5-45d6-b647-a158a496c37b.gif" width="235" height="287" />
 
 ### - Counterweight
+<img src="https://user-images.githubusercontent.com/69701088/206868747-aa6e59a8-9bdb-44c3-a43b-d4fa6b42d427.png" width="300" height="300" />
 
 ### - Servo clamp
+<img src="https://user-images.githubusercontent.com/69701088/206868728-42e6bb73-d078-49e6-b45c-9c7df2e409d5.png" width="300" height="300" />
 
 ## Wood Parts <img src="https://media.giphy.com/media/qRe6xgfn9QNLa/giphy.gif" width="45" height="45"/>
 
@@ -88,7 +82,7 @@ These materials and prices are orientative, feel free to carry out the project i
 
 We first used the normal joystick but we realized that this way we couldn't have the maximum velocity and angle at the same time, so we came up with this idea:
 
-## Squared Joystick
+## Squared Joystick 🕹️ 
 
 With a virtual squared joystick we could place our point on a corner of this square to maximize both velocity and angle.
 
