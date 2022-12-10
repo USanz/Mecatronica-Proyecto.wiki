@@ -59,7 +59,7 @@ These materials and prices are orientative, feel free to carry out the project i
 
 ### - Ball Fasteners 
 
-<img src="https://user-images.githubusercontent.com/69701088/206740027-ca699ed6-e523-493d-93c4-8f133a6fcc51.gif" width="580" height="200" />
+<img src="https://user-images.githubusercontent.com/69701088/206740027-ca699ed6-e523-493d-93c4-8f133a6fcc51.gif" width="650" height="287" />
 <img src="https://user-images.githubusercontent.com/69701088/206794889-d5b22dd2-60d5-45d6-b647-a158a496c37b.gif" width="235" height="287" />
 
 ### - Counterweight
@@ -87,7 +87,8 @@ With a virtual squared joystick we could place our point on a corner of this squ
 To do this we first limit the maximum and minimum bounds of both axes just like in this image.
 
 <img src="https://github.com/USanz/Mecatronica-Proyecto/blob/main/doc/squared_joystick.png" width="350" height="350" />
-<img src="https://user-images.githubusercontent.com/69701088/206793829-51a5fee8-352a-4bcf-a8a6-0e145515064f.gif" width="500" height="350" />
+<!---img src="https://user-images.githubusercontent.com/69701088/206793829-51a5fee8-352a-4bcf-a8a6-0e145515064f.gif" width="500" height="350" /-->
+<img src="https://github.com/USanz/Mecatronica-Proyecto/blob/main/doc/ball_inside.gif" width="600" height="350" />
 
 Then, we convert from polar coordinates to cartesian coordinates to get the x and y from the angle and distance (strength) of the joystick.
 
