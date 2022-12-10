@@ -7,9 +7,9 @@
 
 # Project summary ☑️  
 
-<img src="https://user-images.githubusercontent.com/69701088/206723670-de9b3584-2c27-4316-8116-7304dcddfce0.gif" width="550" height="325"/>
-<img src="https://user-images.githubusercontent.com/69701088/206730027-30f36f1f-48d3-4e30-a970-4cde0afa2c11.gif" width="325" height="325"/>
-
+<img src="https://user-images.githubusercontent.com/69701088/206723670-de9b3584-2c27-4316-8116-7304dcddfce0.gif" width="550" height="350"/>
+<!---img src="https://user-images.githubusercontent.com/69701088/206730027-30f36f1f-48d3-4e30-a970-4cde0afa2c11.gif" width="350" height="325"/-->
+<img src="https://github.com/USanz/Mecatronica-Proyecto/blob/main/doc/ball_inside.gif" width="600" height="350" />
 
 RoBall it is an open source robot project made for the fourth-year subject of robotics software engineering "mechatronics" .
 The goal was to create an all-terrain spherical displacement robot at an affordable cost.
