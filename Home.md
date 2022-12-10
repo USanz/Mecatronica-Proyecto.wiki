@@ -62,8 +62,6 @@ These materials and prices are orientative, feel free to carry out the project i
 <img src="https://user-images.githubusercontent.com/69701088/206740027-ca699ed6-e523-493d-93c4-8f133a6fcc51.gif" width="580" height="200" />
 <img src="https://user-images.githubusercontent.com/69701088/206794889-d5b22dd2-60d5-45d6-b647-a158a496c37b.gif" width="235" height="287" />
 
-<img src="https://user-images.githubusercontent.com/69701088/206866402-a433b535-39ee-43a7-8411-d5e9d24c1bc8.gif" width="580" height="200" />
-
 ### - Counterweight
 
 ### - Servo clamp
@@ -101,8 +99,7 @@ Testing the movement of the robot we concluded that adding more weight to the pe
 
 <img src="https://user-images.githubusercontent.com/69701088/206865163-e1464a41-9163-490a-b756-b9dd49a44b07.gif" width="640" height="288" />
 <img src="https://user-images.githubusercontent.com/69701088/206865887-115545f8-db78-4315-b240-583b8bbdd706.gif" width="640" height="352" />
-
-
+<img src="https://user-images.githubusercontent.com/69701088/206866402-a433b535-39ee-43a7-8411-d5e9d24c1bc8.gif" width="640" height="288" />
 
 # Authors:
 
