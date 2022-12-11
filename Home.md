@@ -101,6 +101,7 @@ The Bluetooth module is connected to A0 and A1 pins, that are used to communicat
 
 <img src="https://github.com/USanz/Mecatronica-Proyecto/blob/main/doc/wiring_diagram.png" width="350" height="350" />
 <img src="https://user-images.githubusercontent.com/69701088/206792067-4bb2fd27-7b3b-494e-a6f6-dbaa014e6a80.gif" width="250" height="350" />
+<img src="https://user-images.githubusercontent.com/69701088/206730027-30f36f1f-48d3-4e30-a970-4cde0afa2c11.gif" width="300" height="350"/>
 
 # Control / Programming :man_technologist: 
 
