@@ -67,12 +67,18 @@ It is important to say that the robot will only tilt but not move if the motors 
 
 ## 3D Printed Parts <img src="https://media.giphy.com/media/l2JhwdnrGvfnoXrzi/giphy.gif" width="45" height="45"/>
 
-### - Ball Fasteners 
+### - Ball Fasteners
+
+They are fitted to the caps of the ball by one side and to the motor by the other.
 
 <img src="https://user-images.githubusercontent.com/69701088/206740027-ca699ed6-e523-493d-93c4-8f133a6fcc51.gif" width="650" height="287" />
 <img src="https://user-images.githubusercontent.com/69701088/206794889-d5b22dd2-60d5-45d6-b647-a158a496c37b.gif" width="235" height="287" />
 
 ### - Counterweight
+
+It is and arm to keep the weight as lower as possible while supporting it. At the same time it is attached to the servo.
+We want the the weight to be as lower as we can because the inertia grows with the mass and with the squared distance, so we search for an equilibrium between putting to much weight to make the lower part of the robot to be always down and to put it as far as we can to have the most inertia when turning. This way we can put less weight but further away from the center, which will help the servo to move it.
+
 <img src="https://user-images.githubusercontent.com/69701088/206868747-aa6e59a8-9bdb-44c3-a43b-d4fa6b42d427.png" width="300" height="300" />
 
 ### - Servo clamp
