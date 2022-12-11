@@ -74,11 +74,14 @@ They are fitted to the caps of the ball by one side and to the motor by the othe
 <img src="https://user-images.githubusercontent.com/69701088/206740027-ca699ed6-e523-493d-93c4-8f133a6fcc51.gif" width="650" height="287" />
 <img src="https://user-images.githubusercontent.com/69701088/206794889-d5b22dd2-60d5-45d6-b647-a158a496c37b.gif" width="235" height="287" />
 
+<img src="https://user-images.githubusercontent.com/69701088/206932700-d49ebe64-1008-4b8a-930a-8a6e95d03774.gif" width="300" height="300" />
+
 ### - Counterweight
 
 It is and arm to keep the weight as lower as possible while supporting it. At the same time it is attached to the servo.
 We want the the weight to be as lower as we can because the inertia grows with the mass and with the squared distance, so we search for an equilibrium between putting to much weight to make the lower part of the robot to be always down and to put it as far as we can to have the most inertia when turning. This way we can put less weight but further away from the center, which will help the servo to move it.
 
+<img src="https://user-images.githubusercontent.com/69701088/206932729-0b9982c6-f038-4c06-9c21-d8f346a5a89a.gif" width="300" height="300" />
 <img src="https://user-images.githubusercontent.com/69701088/206868747-aa6e59a8-9bdb-44c3-a43b-d4fa6b42d427.png" width="300" height="300" />
 
 ### - Servo clamp
@@ -87,7 +90,9 @@ It acts as a stop not to drop the servo as it is fitted into a hole.
 
 We also designed it with holes for the screws.
 
+<img src="https://user-images.githubusercontent.com/69701088/206933018-12debd07-eed4-433b-ab87-6b8a7465158c.gif" width="300" height="300" />
 <img src="https://user-images.githubusercontent.com/69701088/206868728-42e6bb73-d078-49e6-b45c-9c7df2e409d5.png" width="300" height="300" />
+
 
 ## Wood Parts <img src="https://media.giphy.com/media/qRe6xgfn9QNLa/giphy.gif" width="45" height="45"/>
 
