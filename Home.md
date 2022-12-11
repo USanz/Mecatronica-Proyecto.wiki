@@ -47,6 +47,14 @@ These materials and prices are orientative, feel free to carry out the project i
 
 # Mechanics :gear:  
 
+This robot consist on a pendulum inside of a sphere.
+One end of the pendulum is attached to the servo, whose rotation axis matches the center of the sphere in order to move it, while the other tip has most of the weight (batteries and iron pieces), to make this point always the lowest of the robot.
+This is possible because this pendulum is always hanging from the rotation axis of the sphere, which is perpendicular to the rotational axis of the pendulum.
+
+There are DC motors at both ends of the sphere axis. They are connected in reverse as they are pointing in different senses of the same direction, to ensure that the positive and negative velocities will move the robot forward and backward respectively.
+When the robot is inside the sphere (the ferret ball), the motors will move it forward or backward when the servo will tilt it to the left or to the right as the weight in it, is changing the mass center to tilt the sphere axis and turn when moving.
+It is important to say that the robot will only tilt but not move if the motors are at velocity 0, the same way as if you turn the steering wheel of a car without accelerating.
+
 <div align="center">
 
 <img src="https://user-images.githubusercontent.com/69701088/206790990-3f7ed352-b13c-472f-8016-a308913982b9.jpeg" width="250" height="350" />
@@ -66,14 +74,28 @@ These materials and prices are orientative, feel free to carry out the project i
 <img src="https://user-images.githubusercontent.com/69701088/206868747-aa6e59a8-9bdb-44c3-a43b-d4fa6b42d427.png" width="300" height="300" />
 
 ### - Servo clamp
+
+It acts as a stop not to drop the servo as it is fitted into a hole.
+
+We also designed it with holes for the screws.
+
 <img src="https://user-images.githubusercontent.com/69701088/206868728-42e6bb73-d078-49e6-b45c-9c7df2e409d5.png" width="300" height="300" />
 
 ## Wood Parts <img src="https://media.giphy.com/media/qRe6xgfn9QNLa/giphy.gif" width="45" height="45"/>
+
+This part can also be 3D printed but we made it with wood to save time as it was a relatively big piece.
 
 <img src="https://user-images.githubusercontent.com/69701088/206790123-b5071a82-e1f8-4e05-a615-35d3c160413b.jpeg" width="250" height="350" />
 <img src="https://user-images.githubusercontent.com/69701088/206790601-1783f475-31b6-49c6-a240-02bc797405cb.jpeg" width="250" height="350" />
 
 # Electric :zap: 
+
+As it can be seen in the image we feed the Arduino with the 9V battery and the motors with the big 7.2V battery that is connected to the shield (DON'T FORGET TO REMOVE THE EXTERNAL POWER JUMPER). We also feed the servo with this 7.2V battery but we lower the voltage to ~5V since it doesn't accept that much voltage.
+
+Motors and servo are connected to the motor controller shield, and as explained before, one motor is connected opposite of the other.
+Tough the data pin of the servo is connected to the servo pins of this shield it is internally attached to the pin 9, because this shield maps the 9 and 10 pins of the Arduino to its servo pins.
+
+The Bluetooth module is connected to A0 and A1 pins, that are used to communicate via serial as the original Arduino RX (0) and TX (1) pins. We changed these pins via software. The reason of this change is because original RX and TX pins are covered by the shield and we would have to disconnect and reconnect again the module every time we uploaded code to the Arduino since this RX and TX pins are used internally when uploading.
 
 <img src="https://github.com/USanz/Mecatronica-Proyecto/blob/main/doc/wiring_diagram.png" width="350" height="350" />
 <img src="https://user-images.githubusercontent.com/69701088/206792067-4bb2fd27-7b3b-494e-a6f6-dbaa014e6a80.gif" width="250" height="350" />
