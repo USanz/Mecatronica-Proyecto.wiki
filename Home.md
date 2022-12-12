@@ -141,6 +141,8 @@ Testing the movement of the robot we concluded that adding more weight to the pe
 <img src="https://user-images.githubusercontent.com/69701088/206866402-a433b535-39ee-43a7-8411-d5e9d24c1bc8.gif" width="640" height="288" />
 <img src="https://user-images.githubusercontent.com/69701088/207114369-04e47a8c-7acb-4c16-b17e-7f83a65ad04f.gif" width="640" height="288" />
 
+[![Alt text](https://user-images.githubusercontent.com/69701088/207117877-d883d8e8-9320-4a8d-b9c0-691d6a467f4a.png)](https://youtu.be/OJJX1gVyPMo)
+
 # Authors:
 
  - [Unai Sanz](https://github.com/USanz)
