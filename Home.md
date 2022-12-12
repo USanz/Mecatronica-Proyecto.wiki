@@ -126,7 +126,7 @@ To do this we first limit the maximum and minimum bounds of both axes just like 
 
 <img src="https://github.com/USanz/Mecatronica-Proyecto/blob/main/doc/squared_joystick.png" width="350" height="350" />
 <!---img src="https://user-images.githubusercontent.com/69701088/206793829-51a5fee8-352a-4bcf-a8a6-0e145515064f.gif" width="500" height="350" /-->
-<img src="https://github.com/USanz/Mecatronica-Proyecto/blob/main/doc/ball_inside.gif" width="600" height="350" />
+<img src="https://github.com/USanz/Mecatronica-Proyecto/blob/main/doc/ball_inside.gif" width="500" height="350" />
 
 Then, we convert from polar coordinates to cartesian coordinates to get the x and y from the angle and distance (strength) of the joystick.
 
@@ -139,6 +139,7 @@ Testing the movement of the robot we concluded that adding more weight to the pe
 <img src="https://user-images.githubusercontent.com/69701088/206865163-e1464a41-9163-490a-b756-b9dd49a44b07.gif" width="640" height="288" />
 <img src="https://user-images.githubusercontent.com/69701088/206865887-115545f8-db78-4315-b240-583b8bbdd706.gif" width="640" height="352" />
 <img src="https://user-images.githubusercontent.com/69701088/206866402-a433b535-39ee-43a7-8411-d5e9d24c1bc8.gif" width="640" height="288" />
+<img src="https://user-images.githubusercontent.com/69701088/207114369-04e47a8c-7acb-4c16-b17e-7f83a65ad04f.gif" width="640" height="288" />
 
 # Authors:
 
